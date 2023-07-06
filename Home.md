@@ -1,0 +1,1 @@
+Since safety comes first, I decided to build this this website to help the taxi travelers to stop asking around or asking minimum questions to strangers which will reduce crime 
